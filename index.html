@@ -17,7 +17,12 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="simge.svg" type="image/svg+xml">
 <link rel="preload" href="font/sofia-sans-condensed-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="stil.css?v=042c1760">
+<script>
+/* ana dosya gelmezse (zayıf bağlantı) sayfa bir kez kendini yeniler, yine gelmezse sebebini söyler */
+addEventListener('error',function(e){var t=e.target;if(!t||!(t.tagName==='SCRIPT'||t.tagName==='LINK'&&t.rel==='stylesheet'))return;var n=Date.now(),son=0;try{son=+sessionStorage.yeniden||0;sessionStorage.yeniden=n}catch(_){son=n}
+if(n-son>6e4)setTimeout(function(){location.reload()},900);else addEventListener('load',function(){var m=document.getElementById('icerik');if(m&&!m.firstChild)m.textContent='Sayfa yüklenemedi. Bağlantını kontrol edip sayfayı yenile. / The page could not load. Check your connection and refresh.'})},true)
+</script>
+<link rel="stylesheet" href="stil.css?v=a3255244">
 </head>
 <body>
 <a class="atla" href="#icerik">İçeriğe geç / Skip to content</a>
@@ -25,6 +30,6 @@
 <div class="pano" id="pano"><img class="pano-poster" id="poster" alt="" hidden></div>
 <main id="icerik" tabindex="-1"></main>
 <noscript><p style="padding:2rem;color:#fff">Bu site JavaScript ile çalışır. This site needs JavaScript.</p></noscript>
-<script type="module" src="app.js?v=042c1760"></script>
+<script type="module" src="app.js?v=a3255244"></script>
 </body>
 </html>
